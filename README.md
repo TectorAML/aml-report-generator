@@ -1,6 +1,6 @@
 # aml-report-generator
 
-[![CI](https://github.com/ara-avetisyan-git/aml-report-generator/actions/workflows/ci.yml/badge.svg)](https://github.com/ara-avetisyan-git/aml-report-generator/actions)
+[![CI](https://github.com/TectorAML/aml-report-generator/actions/workflows/ci.yml/badge.svg)](https://github.com/TectorAML/aml-report-generator/actions)
 
 Automates the **periodic AML/CFT management report**: it reads CSV extracts (alerts, customer risk, screening results,
 training), checks the data, calculates the KPIs for a chosen period and writes a formatted **Excel workbook with charts**
